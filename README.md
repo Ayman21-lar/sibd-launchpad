@@ -21,7 +21,7 @@ En quelques lignes : ce que fait le système, pour quels acteurs.
 
 - Application Streamlit : (lien)
 - Tableau de bord : fichier .pbix dans `bi/`, ou lien Looker Studio : (lien)
-- Tableau GitHub Projects : (lien)
+- Tableau GitHub Projects : https://github.com/users/Ayman21-lar/projects/1
 
 ## Mode d'emploi
 
