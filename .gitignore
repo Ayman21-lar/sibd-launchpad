@@ -1,0 +1,13 @@
+# Secrets : ne jamais les publier
+secrets.toml
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Fichiers temporaires de Word, Excel et LibreOffice
+~$*
+.~lock*
