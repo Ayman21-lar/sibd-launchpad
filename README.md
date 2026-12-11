@@ -32,4 +32,3 @@ En quelques lignes : ce que fait le système, pour quels acteurs.
 
 | Outil | Pour quoi faire | Parties du rendu concernées | Vérification faite par l'équipe |
 |---|---|---|---|
-| Claude (Anthropic) | Lecture du dossier de l'existant, brouillon du cahier des charges v1 (acteurs, flux, règles de gestion, contradictions, indicateurs), diagramme de flux, recalcul du bilan 2025 à partir de P12 | `docs/Cahier_des_charges_v1_brouillon.docx`, `docs/diagramme_flux_LaunchPad.drawio` | À compléter : relecture de chaque règle et contradiction dans sa pièce source |
