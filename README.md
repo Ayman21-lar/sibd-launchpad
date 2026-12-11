@@ -6,7 +6,7 @@
 
 | Membre | Rôle dans l'équipe | Compte GitHub |
 |---|---|---|
-| Rhahla Mohammed-ihab | | |
+| Rhahla Mohammed-ihab | | medihabrhahla |
 | Laabarta Meriem | | |
 | Amiry Aya | | |
 | Largou Ayman | | Ayman21-lar |
