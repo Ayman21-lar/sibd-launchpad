@@ -7,8 +7,8 @@
 | Membre | Rôle dans l'équipe | Compte GitHub |
 |---|---|---|
 | Rhahla Mohammed-ihab | | medihabrhahla |
-| Laabarta Meriem | | |
-| Amiry Aya | | |
+| Laabarta Meriem | | laabartameriem |
+| Amiry Aya | | ayaamiry |
 | Largou Ayman | | Ayman21-lar |
 
 Variante : V__ - secteur : ____
