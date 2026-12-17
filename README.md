@@ -34,3 +34,4 @@ En quelques lignes : ce que fait le système, pour quels acteurs.
 | Outil | Pour quoi faire | Parties du rendu concernées | Vérification faite par l'équipe |
 |---|---|---|---|
 | Claude (Anthropic) | Aide à la création du tableau GitHub Projects et des issues de suivi des tâches (séance 1 à soutenance) | Tableau GitHub Projects, issues #1 à #26 | Tâches relues et assignées par l'équipe |
+| Claude (Anthropic) | Aide à la rédaction des sections « Contexte et périmètre » et « Analyse de l'existant » à partir des pièces P00 à P12 | Cahier des charges v1, sections 1 et 2 | Contenu relu par l'équipe, sources vérifiées dans les pièces, périmètre validé en équipe |
