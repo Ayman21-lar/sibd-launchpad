@@ -11,7 +11,7 @@
 | Amiry Aya | | ayaamiry |
 | Largou Ayman | | Ayman21-lar |
 
-Variante : V__ - secteur : ____
+Variante : V05 - secteur : Edtech
 
 ## Présentation
 
