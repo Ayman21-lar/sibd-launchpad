@@ -49,7 +49,7 @@
           <mxGeometry x="960" y="40" width="240" height="82" as="geometry" />
         </mxCell>
         <mxCell id="incubation" value="Startup / Incubation
-(déterminant : code_equipe)&#10;- nom_startup&#10;- date_offre&#10;- date_acceptation&#10;- date_convention&#10;- date_debut&#10;- mentor (réf.)&#10;- avis_mentor&#10;- date_avis&#10;- recommandation_demo_day&#10;- justification_avis&#10;- nb_seances [calculée]&#10;- decision_demo_day [calculée]&#10;- date_abandon&#10;- statut_startup&#10;- remarques" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#e1d5e7;spacing=6;" vertex="1" parent="1">
+(déterminant : code_equipe)&#10;- nom_startup&#10;- date_offre&#10;- date_acceptation&#10;- date_convention&#10;- date_debut&#10;- mentor (réf.)&#10;- avis_mentor&#10;- date_avis&#10;- recommandation_demo_day&#10;- justification_avis&#10;- nb_seances [calculée]&#10;- decision_demo_day [calculée]&#10;- date_abandon&#10;- remarques" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#e1d5e7;spacing=6;" vertex="1" parent="1">
           <mxGeometry x="960" y="300" width="240" height="316" as="geometry" />
         </mxCell>
         <mxCell id="jalon" value="Jalon
@@ -118,6 +118,18 @@
         </mxCell>
         <mxCell id="e16" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="financement" target="investisseur">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="historique_statut" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#ffe6cc;spacing=6;" value="Historique des statuts (déterminant : code_equipe + code_statut)&#10;- date_statut" vertex="1">
+          <mxGeometry height="80" width="240" x="700" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="statut" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=11;fillColor=#ffe6cc;spacing=6;" value="Statut (déterminant : code_statut)&#10;- libelle_statut" vertex="1">
+          <mxGeometry height="64" width="240" x="700" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="historique_statut" style="endArrow=block;html=1;fontSize=10;" target="equipe">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="historique_statut" style="endArrow=block;html=1;fontSize=10;rounded=0;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="statut">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="680" y="560" /><mxPoint x="680" y="782" /></Array></mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
